@@ -16,8 +16,14 @@
     "editor.defaultFormatter": "lumirelle.shell-format-rev"
   },
   "cSpell.words": [
+    "agentic",
+    "agentskills",
+    "automatable",
+    "frontmatter",
     "jpickwell",
-    "pickwell"
+    "pickwell",
+    "skillcheck",
+    "tiktoken"
   ],
   "editor.codeActionsOnSave": {
     "source.sort.json": "explicit"
@@ -26,6 +32,7 @@
   "editor.detectIndentation": false,
   "editor.formatOnSave": true,
   "files.associations": {
+    "*.md.template": "markdown",
     "dprint.json": "jsonc"
   },
   "workbench.editorAssociations": {
