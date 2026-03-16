@@ -1,0 +1,35 @@
+{
+  "[dockerfile]": {
+    "editor.defaultFormatter": "lumirelle.shell-format-rev"
+  },
+  "[dotenv]": {
+    "editor.defaultFormatter": "lumirelle.shell-format-rev"
+  },
+  "[ignore]": {
+    "editor.defaultFormatter": "lumirelle.shell-format-rev"
+  },
+  "[properties]": {
+    "editor.defaultFormatter": "lumirelle.shell-format-rev",
+    "editor.formatOnSave": false
+  },
+  "[shellscript]": {
+    "editor.defaultFormatter": "lumirelle.shell-format-rev"
+  },
+  "cSpell.words": [
+    "jpickwell",
+    "pickwell"
+  ],
+  "editor.codeActionsOnSave": {
+    "source.sort.json": "explicit"
+  },
+  "editor.defaultFormatter": "dprint.dprint",
+  "editor.detectIndentation": false,
+  "editor.formatOnSave": true,
+  "files.associations": {
+    "dprint.json": "jsonc"
+  },
+  "workbench.editorAssociations": {
+    "*.md": "workbench.editor.markdown",
+    "*.mdc": "workbench.editor.markdown"
+  }
+}

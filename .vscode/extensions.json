@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "dprint.dprint",
+    "editorconfig.editorconfig",
+    "hverlin.mise-vscode",
+    "lumirelle.shell-format-rev",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}
