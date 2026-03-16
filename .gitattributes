@@ -1,0 +1,5 @@
+* eol=lf text=auto
+
+/.*ignore linguist-generated=true
+/.vscode/*.json linguist-language=jsonc
+/pnpm-lock.yaml linguist-generated=true
